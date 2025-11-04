@@ -1,0 +1,2 @@
+--> check is git is present in system --- go to cmd and type git -v 
+--> create a folder on desktop and inside it create a file
